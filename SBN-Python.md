@@ -98,7 +98,7 @@ Failure simulation can be performed by setting an environment variable in the sc
           os.kill(os.getpid(), signal.SIGKILL)
 ```
 
-Example of the script is available at the [link](https://git.cmmshq.ru/subordination/cps-21-python/blob/master/benchmark_python.sh)
+Example of the script is available at the [link](https://github.com/igankevich/subordination/wiki/SBN-Python-benchmark)
 
 ## Example of program
 In order to measure performance and test all fault tolerance scenarios, a **batch processing task** was implemented to restore the frequency-directed spectrum of
