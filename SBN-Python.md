@@ -86,7 +86,7 @@ Script  steps:
 1. Installing dependencies and building on each nodes;
 2. Kill all processes with sbnd, sbnc and sbn-python3 on each node;
 3. Running sbnd on each node;
-4. Running sbnc with sbn-python3 and program on each node;
+4. Running sbnc with sbn-python3 and program on first node;
 5. Collecting and accumulating results.
 
 Failure simulation can be performed by setting an environment variable in the script and calling process termination commands at the appropriate place in the program:
