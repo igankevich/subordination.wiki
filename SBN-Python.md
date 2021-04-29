@@ -108,14 +108,14 @@ These tasks are the following. Each station stores recordings of the sea wave fr
 encoded in five variables. Each record contains the measurement date and discrete spectrum values for each of the frequencies.
 Each file contains records of only one of the stations for a period of time equal to one year.
 
-![output-onlinepngtools](output-onlinepngtools.png)
+![output-onlinepngtools](https://user-images.githubusercontent.com/32986168/116607347-8afd8580-a93a-11eb-8e4a-a8cc3a79b0c0.png)
 
 The program scans the input directory for files and groups them by year and station number. Data from each of the five files was combined into a single tuple using a separate control object and joined by the measurement date. At the same time, all omissions and duplicates were processed. Then the variance in the child objects was calculated using the formula. After calculating all the variances, the program ended.
 
-![1](1.png)
+![1](https://user-images.githubusercontent.com/32986168/116607305-7d480000-a93a-11eb-82b4-00102a77bdcd.png)
 
-The implementation is available at the [link](https://git.cmmshq.ru/subordination/subordination/blob/dev/src/examples/python/spec.py)
+The implementation is available at the [link](https://github.com/igankevich/subordination/blob/dev/src/examples/python/spec.py)
 
 Next, performance testing was performed in various versions. Without failures and with simulating the failure of the node on which the master control object, its copy or subordinate object is located, as well as the failure of all nodes in comparison with the execution of the program without failures. The number of nodes involved in the cluster changed from 1 to 6. The test was repeated 3 times, then the results were averaged. Result below:
 
-![bench_perfomance_failure2](bench_perfomance_failure2.png)
+![bench_perfomance_failure2](https://user-images.githubusercontent.com/32986168/116607384-9781de00-a93a-11eb-88cf-71fb9062d078.png)
