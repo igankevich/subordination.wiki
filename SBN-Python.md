@@ -7,7 +7,7 @@
    cp guix/channels.scm $HOME/.config/guix/channels.scm
    guix pull
   ```
-- Setting up the environmen
+- Setting up the environment
   ```bash
    guix environment -m guix/manifest.scm
   ```
